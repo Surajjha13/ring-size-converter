@@ -51,6 +51,10 @@ Paste a whole list of ring sizes and convert every one between US, UK, EU, Japan
 
 `npm run data` rebuilds them from the library. `npm test` runs the tests.
 
+The CSV files are also on [Zenodo](https://doi.org/10.5281/zenodo.25650365) and [Kaggle](https://www.kaggle.com/datasets/surajkumarjha1/ring-size-conversion-us-uk-eu-japan-and-mm). To cite them:
+
+> Ring Sizer Hub (2026). Ring size conversion data: US, UK, EU, Japan, millimetres and inches (1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25650365
+
 ## Use the code
 
 `lib/ring-size.js` is a single ES module for browsers and Node 18+.
