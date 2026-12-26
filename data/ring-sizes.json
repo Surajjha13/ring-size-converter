@@ -1,0 +1,272 @@
+[
+ {
+  "us": 3,
+  "uk": "F",
+  "eu": 44,
+  "japan": 4,
+  "diameter_mm": 14.07,
+  "circumference_mm": 44.2,
+  "diameter_in": 0.554,
+  "circumference_in": 1.74
+ },
+ {
+  "us": 3.5,
+  "uk": "G",
+  "eu": 45,
+  "japan": 5,
+  "diameter_mm": 14.47,
+  "circumference_mm": 45.47,
+  "diameter_in": 0.57,
+  "circumference_in": 1.79
+ },
+ {
+  "us": 4,
+  "uk": "H",
+  "eu": 47,
+  "japan": 7,
+  "diameter_mm": 14.88,
+  "circumference_mm": 46.75,
+  "diameter_in": 0.586,
+  "circumference_in": 1.841
+ },
+ {
+  "us": 4.5,
+  "uk": "I",
+  "eu": 48,
+  "japan": 8,
+  "diameter_mm": 15.29,
+  "circumference_mm": 48.03,
+  "diameter_in": 0.602,
+  "circumference_in": 1.891
+ },
+ {
+  "us": 5,
+  "uk": "J",
+  "eu": 49,
+  "japan": 9,
+  "diameter_mm": 15.69,
+  "circumference_mm": 49.3,
+  "diameter_in": 0.618,
+  "circumference_in": 1.941
+ },
+ {
+  "us": 5.5,
+  "uk": "K",
+  "eu": 51,
+  "japan": 11,
+  "diameter_mm": 16.1,
+  "circumference_mm": 50.58,
+  "diameter_in": 0.634,
+  "circumference_in": 1.991
+ },
+ {
+  "us": 6,
+  "uk": "L",
+  "eu": 52,
+  "japan": 12,
+  "diameter_mm": 16.51,
+  "circumference_mm": 51.86,
+  "diameter_in": 0.65,
+  "circumference_in": 2.042
+ },
+ {
+  "us": 6.5,
+  "uk": "M",
+  "eu": 53,
+  "japan": 13,
+  "diameter_mm": 16.91,
+  "circumference_mm": 53.13,
+  "diameter_in": 0.666,
+  "circumference_in": 2.092
+ },
+ {
+  "us": 7,
+  "uk": "N",
+  "eu": 54,
+  "japan": 14,
+  "diameter_mm": 17.32,
+  "circumference_mm": 54.41,
+  "diameter_in": 0.682,
+  "circumference_in": 2.142
+ },
+ {
+  "us": 7.5,
+  "uk": "O",
+  "eu": 56,
+  "japan": 16,
+  "diameter_mm": 17.73,
+  "circumference_mm": 55.69,
+  "diameter_in": 0.698,
+  "circumference_in": 2.193
+ },
+ {
+  "us": 8,
+  "uk": "P",
+  "eu": 57,
+  "japan": 17,
+  "diameter_mm": 18.13,
+  "circumference_mm": 56.96,
+  "diameter_in": 0.714,
+  "circumference_in": 2.243
+ },
+ {
+  "us": 8.5,
+  "uk": "Q",
+  "eu": 58,
+  "japan": 18,
+  "diameter_mm": 18.54,
+  "circumference_mm": 58.24,
+  "diameter_in": 0.73,
+  "circumference_in": 2.293
+ },
+ {
+  "us": 9,
+  "uk": "R",
+  "eu": 60,
+  "japan": 20,
+  "diameter_mm": 18.95,
+  "circumference_mm": 59.52,
+  "diameter_in": 0.746,
+  "circumference_in": 2.343
+ },
+ {
+  "us": 9.5,
+  "uk": "S",
+  "eu": 61,
+  "japan": 21,
+  "diameter_mm": 19.35,
+  "circumference_mm": 60.79,
+  "diameter_in": 0.762,
+  "circumference_in": 2.393
+ },
+ {
+  "us": 10,
+  "uk": "T",
+  "eu": 62,
+  "japan": 22,
+  "diameter_mm": 19.76,
+  "circumference_mm": 62.07,
+  "diameter_in": 0.778,
+  "circumference_in": 2.444
+ },
+ {
+  "us": 10.5,
+  "uk": "U",
+  "eu": 63,
+  "japan": 23,
+  "diameter_mm": 20.16,
+  "circumference_mm": 63.35,
+  "diameter_in": 0.794,
+  "circumference_in": 2.494
+ },
+ {
+  "us": 11,
+  "uk": "V",
+  "eu": 65,
+  "japan": 25,
+  "diameter_mm": 20.57,
+  "circumference_mm": 64.63,
+  "diameter_in": 0.81,
+  "circumference_in": 2.544
+ },
+ {
+  "us": 11.5,
+  "uk": "W",
+  "eu": 66,
+  "japan": 26,
+  "diameter_mm": 20.98,
+  "circumference_mm": 65.9,
+  "diameter_in": 0.826,
+  "circumference_in": 2.594
+ },
+ {
+  "us": 12,
+  "uk": "X",
+  "eu": 67,
+  "japan": 27,
+  "diameter_mm": 21.38,
+  "circumference_mm": 67.18,
+  "diameter_in": 0.842,
+  "circumference_in": 2.645
+ },
+ {
+  "us": 12.5,
+  "uk": "Y",
+  "eu": 68,
+  "japan": 28,
+  "diameter_mm": 21.79,
+  "circumference_mm": 68.46,
+  "diameter_in": 0.858,
+  "circumference_in": 2.695
+ },
+ {
+  "us": 13,
+  "uk": "Z",
+  "eu": 70,
+  "japan": 30,
+  "diameter_mm": 22.2,
+  "circumference_mm": 69.73,
+  "diameter_in": 0.874,
+  "circumference_in": 2.745
+ },
+ {
+  "us": 13.5,
+  "uk": "Z+1",
+  "eu": 71,
+  "japan": 31,
+  "diameter_mm": 22.6,
+  "circumference_mm": 71.01,
+  "diameter_in": 0.89,
+  "circumference_in": 2.796
+ },
+ {
+  "us": 14,
+  "uk": "Z+2",
+  "eu": 72,
+  "japan": 32,
+  "diameter_mm": 23.01,
+  "circumference_mm": 72.29,
+  "diameter_in": 0.906,
+  "circumference_in": 2.846
+ },
+ {
+  "us": 14.5,
+  "uk": "Z+3",
+  "eu": 74,
+  "japan": 34,
+  "diameter_mm": 23.42,
+  "circumference_mm": 73.56,
+  "diameter_in": 0.922,
+  "circumference_in": 2.896
+ },
+ {
+  "us": 15,
+  "uk": "Z+4",
+  "eu": 75,
+  "japan": 35,
+  "diameter_mm": 23.82,
+  "circumference_mm": 74.84,
+  "diameter_in": 0.938,
+  "circumference_in": 2.946
+ },
+ {
+  "us": 15.5,
+  "uk": "Z+5",
+  "eu": 76,
+  "japan": 36,
+  "diameter_mm": 24.23,
+  "circumference_mm": 76.12,
+  "diameter_in": 0.954,
+  "circumference_in": 2.997
+ },
+ {
+  "us": 16,
+  "uk": "Z+6",
+  "eu": 77,
+  "japan": 37,
+  "diameter_mm": 24.63,
+  "circumference_mm": 77.39,
+  "diameter_in": 0.97,
+  "circumference_in": 3.047
+ }
+]

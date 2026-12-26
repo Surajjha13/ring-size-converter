@@ -1,0 +1,956 @@
+[
+ {
+  "diameter_mm": 14.1,
+  "circumference_mm": 44.3,
+  "us_exact": 3.04,
+  "us_nearest_half": 3,
+  "uk_nearest": "F",
+  "eu": 44,
+  "japan": 4
+ },
+ {
+  "diameter_mm": 14.2,
+  "circumference_mm": 44.61,
+  "us_exact": 3.16,
+  "us_nearest_half": 3,
+  "uk_nearest": "F",
+  "eu": 45,
+  "japan": 5
+ },
+ {
+  "diameter_mm": 14.3,
+  "circumference_mm": 44.92,
+  "us_exact": 3.28,
+  "us_nearest_half": 3.5,
+  "uk_nearest": "G",
+  "eu": 45,
+  "japan": 5
+ },
+ {
+  "diameter_mm": 14.4,
+  "circumference_mm": 45.24,
+  "us_exact": 3.41,
+  "us_nearest_half": 3.5,
+  "uk_nearest": "G",
+  "eu": 45,
+  "japan": 5
+ },
+ {
+  "diameter_mm": 14.5,
+  "circumference_mm": 45.55,
+  "us_exact": 3.53,
+  "us_nearest_half": 3.5,
+  "uk_nearest": "G",
+  "eu": 46,
+  "japan": 6
+ },
+ {
+  "diameter_mm": 14.6,
+  "circumference_mm": 45.87,
+  "us_exact": 3.65,
+  "us_nearest_half": 3.5,
+  "uk_nearest": "G",
+  "eu": 46,
+  "japan": 6
+ },
+ {
+  "diameter_mm": 14.7,
+  "circumference_mm": 46.18,
+  "us_exact": 3.78,
+  "us_nearest_half": 4,
+  "uk_nearest": "H",
+  "eu": 46,
+  "japan": 6
+ },
+ {
+  "diameter_mm": 14.8,
+  "circumference_mm": 46.5,
+  "us_exact": 3.9,
+  "us_nearest_half": 4,
+  "uk_nearest": "H",
+  "eu": 46,
+  "japan": 6
+ },
+ {
+  "diameter_mm": 14.9,
+  "circumference_mm": 46.81,
+  "us_exact": 4.02,
+  "us_nearest_half": 4,
+  "uk_nearest": "H",
+  "eu": 47,
+  "japan": 7
+ },
+ {
+  "diameter_mm": 15,
+  "circumference_mm": 47.12,
+  "us_exact": 4.15,
+  "us_nearest_half": 4,
+  "uk_nearest": "H",
+  "eu": 47,
+  "japan": 7
+ },
+ {
+  "diameter_mm": 15.1,
+  "circumference_mm": 47.44,
+  "us_exact": 4.27,
+  "us_nearest_half": 4.5,
+  "uk_nearest": "I",
+  "eu": 47,
+  "japan": 7
+ },
+ {
+  "diameter_mm": 15.2,
+  "circumference_mm": 47.75,
+  "us_exact": 4.39,
+  "us_nearest_half": 4.5,
+  "uk_nearest": "I",
+  "eu": 48,
+  "japan": 8
+ },
+ {
+  "diameter_mm": 15.3,
+  "circumference_mm": 48.07,
+  "us_exact": 4.52,
+  "us_nearest_half": 4.5,
+  "uk_nearest": "I",
+  "eu": 48,
+  "japan": 8
+ },
+ {
+  "diameter_mm": 15.4,
+  "circumference_mm": 48.38,
+  "us_exact": 4.64,
+  "us_nearest_half": 4.5,
+  "uk_nearest": "I",
+  "eu": 48,
+  "japan": 8
+ },
+ {
+  "diameter_mm": 15.5,
+  "circumference_mm": 48.69,
+  "us_exact": 4.76,
+  "us_nearest_half": 5,
+  "uk_nearest": "J",
+  "eu": 49,
+  "japan": 9
+ },
+ {
+  "diameter_mm": 15.6,
+  "circumference_mm": 49.01,
+  "us_exact": 4.88,
+  "us_nearest_half": 5,
+  "uk_nearest": "J",
+  "eu": 49,
+  "japan": 9
+ },
+ {
+  "diameter_mm": 15.7,
+  "circumference_mm": 49.32,
+  "us_exact": 5.01,
+  "us_nearest_half": 5,
+  "uk_nearest": "J",
+  "eu": 49,
+  "japan": 9
+ },
+ {
+  "diameter_mm": 15.8,
+  "circumference_mm": 49.64,
+  "us_exact": 5.13,
+  "us_nearest_half": 5,
+  "uk_nearest": "J",
+  "eu": 50,
+  "japan": 10
+ },
+ {
+  "diameter_mm": 15.9,
+  "circumference_mm": 49.95,
+  "us_exact": 5.25,
+  "us_nearest_half": 5.5,
+  "uk_nearest": "K",
+  "eu": 50,
+  "japan": 10
+ },
+ {
+  "diameter_mm": 16,
+  "circumference_mm": 50.27,
+  "us_exact": 5.38,
+  "us_nearest_half": 5.5,
+  "uk_nearest": "K",
+  "eu": 50,
+  "japan": 10
+ },
+ {
+  "diameter_mm": 16.1,
+  "circumference_mm": 50.58,
+  "us_exact": 5.5,
+  "us_nearest_half": 5.5,
+  "uk_nearest": "K",
+  "eu": 51,
+  "japan": 11
+ },
+ {
+  "diameter_mm": 16.2,
+  "circumference_mm": 50.89,
+  "us_exact": 5.62,
+  "us_nearest_half": 5.5,
+  "uk_nearest": "K",
+  "eu": 51,
+  "japan": 11
+ },
+ {
+  "diameter_mm": 16.3,
+  "circumference_mm": 51.21,
+  "us_exact": 5.75,
+  "us_nearest_half": 5.5,
+  "uk_nearest": "K",
+  "eu": 51,
+  "japan": 11
+ },
+ {
+  "diameter_mm": 16.4,
+  "circumference_mm": 51.52,
+  "us_exact": 5.87,
+  "us_nearest_half": 6,
+  "uk_nearest": "L",
+  "eu": 52,
+  "japan": 12
+ },
+ {
+  "diameter_mm": 16.5,
+  "circumference_mm": 51.84,
+  "us_exact": 5.99,
+  "us_nearest_half": 6,
+  "uk_nearest": "L",
+  "eu": 52,
+  "japan": 12
+ },
+ {
+  "diameter_mm": 16.6,
+  "circumference_mm": 52.15,
+  "us_exact": 6.11,
+  "us_nearest_half": 6,
+  "uk_nearest": "L",
+  "eu": 52,
+  "japan": 12
+ },
+ {
+  "diameter_mm": 16.7,
+  "circumference_mm": 52.46,
+  "us_exact": 6.24,
+  "us_nearest_half": 6,
+  "uk_nearest": "L",
+  "eu": 52,
+  "japan": 12
+ },
+ {
+  "diameter_mm": 16.8,
+  "circumference_mm": 52.78,
+  "us_exact": 6.36,
+  "us_nearest_half": 6.5,
+  "uk_nearest": "M",
+  "eu": 53,
+  "japan": 13
+ },
+ {
+  "diameter_mm": 16.9,
+  "circumference_mm": 53.09,
+  "us_exact": 6.48,
+  "us_nearest_half": 6.5,
+  "uk_nearest": "M",
+  "eu": 53,
+  "japan": 13
+ },
+ {
+  "diameter_mm": 17,
+  "circumference_mm": 53.41,
+  "us_exact": 6.61,
+  "us_nearest_half": 6.5,
+  "uk_nearest": "M",
+  "eu": 53,
+  "japan": 13
+ },
+ {
+  "diameter_mm": 17.1,
+  "circumference_mm": 53.72,
+  "us_exact": 6.73,
+  "us_nearest_half": 6.5,
+  "uk_nearest": "M",
+  "eu": 54,
+  "japan": 14
+ },
+ {
+  "diameter_mm": 17.2,
+  "circumference_mm": 54.04,
+  "us_exact": 6.85,
+  "us_nearest_half": 7,
+  "uk_nearest": "N",
+  "eu": 54,
+  "japan": 14
+ },
+ {
+  "diameter_mm": 17.3,
+  "circumference_mm": 54.35,
+  "us_exact": 6.98,
+  "us_nearest_half": 7,
+  "uk_nearest": "N",
+  "eu": 54,
+  "japan": 14
+ },
+ {
+  "diameter_mm": 17.4,
+  "circumference_mm": 54.66,
+  "us_exact": 7.1,
+  "us_nearest_half": 7,
+  "uk_nearest": "N",
+  "eu": 55,
+  "japan": 15
+ },
+ {
+  "diameter_mm": 17.5,
+  "circumference_mm": 54.98,
+  "us_exact": 7.22,
+  "us_nearest_half": 7,
+  "uk_nearest": "N",
+  "eu": 55,
+  "japan": 15
+ },
+ {
+  "diameter_mm": 17.6,
+  "circumference_mm": 55.29,
+  "us_exact": 7.34,
+  "us_nearest_half": 7.5,
+  "uk_nearest": "O",
+  "eu": 55,
+  "japan": 15
+ },
+ {
+  "diameter_mm": 17.7,
+  "circumference_mm": 55.61,
+  "us_exact": 7.47,
+  "us_nearest_half": 7.5,
+  "uk_nearest": "O",
+  "eu": 56,
+  "japan": 16
+ },
+ {
+  "diameter_mm": 17.8,
+  "circumference_mm": 55.92,
+  "us_exact": 7.59,
+  "us_nearest_half": 7.5,
+  "uk_nearest": "O",
+  "eu": 56,
+  "japan": 16
+ },
+ {
+  "diameter_mm": 17.9,
+  "circumference_mm": 56.23,
+  "us_exact": 7.71,
+  "us_nearest_half": 7.5,
+  "uk_nearest": "O",
+  "eu": 56,
+  "japan": 16
+ },
+ {
+  "diameter_mm": 18,
+  "circumference_mm": 56.55,
+  "us_exact": 7.84,
+  "us_nearest_half": 8,
+  "uk_nearest": "P",
+  "eu": 57,
+  "japan": 17
+ },
+ {
+  "diameter_mm": 18.1,
+  "circumference_mm": 56.86,
+  "us_exact": 7.96,
+  "us_nearest_half": 8,
+  "uk_nearest": "P",
+  "eu": 57,
+  "japan": 17
+ },
+ {
+  "diameter_mm": 18.2,
+  "circumference_mm": 57.18,
+  "us_exact": 8.08,
+  "us_nearest_half": 8,
+  "uk_nearest": "P",
+  "eu": 57,
+  "japan": 17
+ },
+ {
+  "diameter_mm": 18.3,
+  "circumference_mm": 57.49,
+  "us_exact": 8.21,
+  "us_nearest_half": 8,
+  "uk_nearest": "P",
+  "eu": 57,
+  "japan": 17
+ },
+ {
+  "diameter_mm": 18.4,
+  "circumference_mm": 57.81,
+  "us_exact": 8.33,
+  "us_nearest_half": 8.5,
+  "uk_nearest": "Q",
+  "eu": 58,
+  "japan": 18
+ },
+ {
+  "diameter_mm": 18.5,
+  "circumference_mm": 58.12,
+  "us_exact": 8.45,
+  "us_nearest_half": 8.5,
+  "uk_nearest": "Q",
+  "eu": 58,
+  "japan": 18
+ },
+ {
+  "diameter_mm": 18.6,
+  "circumference_mm": 58.43,
+  "us_exact": 8.58,
+  "us_nearest_half": 8.5,
+  "uk_nearest": "Q",
+  "eu": 58,
+  "japan": 18
+ },
+ {
+  "diameter_mm": 18.7,
+  "circumference_mm": 58.75,
+  "us_exact": 8.7,
+  "us_nearest_half": 8.5,
+  "uk_nearest": "Q",
+  "eu": 59,
+  "japan": 19
+ },
+ {
+  "diameter_mm": 18.8,
+  "circumference_mm": 59.06,
+  "us_exact": 8.82,
+  "us_nearest_half": 9,
+  "uk_nearest": "R",
+  "eu": 59,
+  "japan": 19
+ },
+ {
+  "diameter_mm": 18.9,
+  "circumference_mm": 59.38,
+  "us_exact": 8.94,
+  "us_nearest_half": 9,
+  "uk_nearest": "R",
+  "eu": 59,
+  "japan": 19
+ },
+ {
+  "diameter_mm": 19,
+  "circumference_mm": 59.69,
+  "us_exact": 9.07,
+  "us_nearest_half": 9,
+  "uk_nearest": "R",
+  "eu": 60,
+  "japan": 20
+ },
+ {
+  "diameter_mm": 19.1,
+  "circumference_mm": 60,
+  "us_exact": 9.19,
+  "us_nearest_half": 9,
+  "uk_nearest": "R",
+  "eu": 60,
+  "japan": 20
+ },
+ {
+  "diameter_mm": 19.2,
+  "circumference_mm": 60.32,
+  "us_exact": 9.31,
+  "us_nearest_half": 9.5,
+  "uk_nearest": "S",
+  "eu": 60,
+  "japan": 20
+ },
+ {
+  "diameter_mm": 19.3,
+  "circumference_mm": 60.63,
+  "us_exact": 9.44,
+  "us_nearest_half": 9.5,
+  "uk_nearest": "S",
+  "eu": 61,
+  "japan": 21
+ },
+ {
+  "diameter_mm": 19.4,
+  "circumference_mm": 60.95,
+  "us_exact": 9.56,
+  "us_nearest_half": 9.5,
+  "uk_nearest": "S",
+  "eu": 61,
+  "japan": 21
+ },
+ {
+  "diameter_mm": 19.5,
+  "circumference_mm": 61.26,
+  "us_exact": 9.68,
+  "us_nearest_half": 9.5,
+  "uk_nearest": "S",
+  "eu": 61,
+  "japan": 21
+ },
+ {
+  "diameter_mm": 19.6,
+  "circumference_mm": 61.58,
+  "us_exact": 9.81,
+  "us_nearest_half": 10,
+  "uk_nearest": "T",
+  "eu": 62,
+  "japan": 22
+ },
+ {
+  "diameter_mm": 19.7,
+  "circumference_mm": 61.89,
+  "us_exact": 9.93,
+  "us_nearest_half": 10,
+  "uk_nearest": "T",
+  "eu": 62,
+  "japan": 22
+ },
+ {
+  "diameter_mm": 19.8,
+  "circumference_mm": 62.2,
+  "us_exact": 10.05,
+  "us_nearest_half": 10,
+  "uk_nearest": "T",
+  "eu": 62,
+  "japan": 22
+ },
+ {
+  "diameter_mm": 19.9,
+  "circumference_mm": 62.52,
+  "us_exact": 10.17,
+  "us_nearest_half": 10,
+  "uk_nearest": "T",
+  "eu": 63,
+  "japan": 23
+ },
+ {
+  "diameter_mm": 20,
+  "circumference_mm": 62.83,
+  "us_exact": 10.3,
+  "us_nearest_half": 10.5,
+  "uk_nearest": "U",
+  "eu": 63,
+  "japan": 23
+ },
+ {
+  "diameter_mm": 20.1,
+  "circumference_mm": 63.15,
+  "us_exact": 10.42,
+  "us_nearest_half": 10.5,
+  "uk_nearest": "U",
+  "eu": 63,
+  "japan": 23
+ },
+ {
+  "diameter_mm": 20.2,
+  "circumference_mm": 63.46,
+  "us_exact": 10.54,
+  "us_nearest_half": 10.5,
+  "uk_nearest": "U",
+  "eu": 63,
+  "japan": 23
+ },
+ {
+  "diameter_mm": 20.3,
+  "circumference_mm": 63.77,
+  "us_exact": 10.67,
+  "us_nearest_half": 10.5,
+  "uk_nearest": "U",
+  "eu": 64,
+  "japan": 24
+ },
+ {
+  "diameter_mm": 20.4,
+  "circumference_mm": 64.09,
+  "us_exact": 10.79,
+  "us_nearest_half": 11,
+  "uk_nearest": "V",
+  "eu": 64,
+  "japan": 24
+ },
+ {
+  "diameter_mm": 20.5,
+  "circumference_mm": 64.4,
+  "us_exact": 10.91,
+  "us_nearest_half": 11,
+  "uk_nearest": "V",
+  "eu": 64,
+  "japan": 24
+ },
+ {
+  "diameter_mm": 20.6,
+  "circumference_mm": 64.72,
+  "us_exact": 11.04,
+  "us_nearest_half": 11,
+  "uk_nearest": "V",
+  "eu": 65,
+  "japan": 25
+ },
+ {
+  "diameter_mm": 20.7,
+  "circumference_mm": 65.03,
+  "us_exact": 11.16,
+  "us_nearest_half": 11,
+  "uk_nearest": "V",
+  "eu": 65,
+  "japan": 25
+ },
+ {
+  "diameter_mm": 20.8,
+  "circumference_mm": 65.35,
+  "us_exact": 11.28,
+  "us_nearest_half": 11.5,
+  "uk_nearest": "W",
+  "eu": 65,
+  "japan": 25
+ },
+ {
+  "diameter_mm": 20.9,
+  "circumference_mm": 65.66,
+  "us_exact": 11.41,
+  "us_nearest_half": 11.5,
+  "uk_nearest": "W",
+  "eu": 66,
+  "japan": 26
+ },
+ {
+  "diameter_mm": 21,
+  "circumference_mm": 65.97,
+  "us_exact": 11.53,
+  "us_nearest_half": 11.5,
+  "uk_nearest": "W",
+  "eu": 66,
+  "japan": 26
+ },
+ {
+  "diameter_mm": 21.1,
+  "circumference_mm": 66.29,
+  "us_exact": 11.65,
+  "us_nearest_half": 11.5,
+  "uk_nearest": "W",
+  "eu": 66,
+  "japan": 26
+ },
+ {
+  "diameter_mm": 21.2,
+  "circumference_mm": 66.6,
+  "us_exact": 11.77,
+  "us_nearest_half": 12,
+  "uk_nearest": "X",
+  "eu": 67,
+  "japan": 27
+ },
+ {
+  "diameter_mm": 21.3,
+  "circumference_mm": 66.92,
+  "us_exact": 11.9,
+  "us_nearest_half": 12,
+  "uk_nearest": "X",
+  "eu": 67,
+  "japan": 27
+ },
+ {
+  "diameter_mm": 21.4,
+  "circumference_mm": 67.23,
+  "us_exact": 12.02,
+  "us_nearest_half": 12,
+  "uk_nearest": "X",
+  "eu": 67,
+  "japan": 27
+ },
+ {
+  "diameter_mm": 21.5,
+  "circumference_mm": 67.54,
+  "us_exact": 12.14,
+  "us_nearest_half": 12,
+  "uk_nearest": "X",
+  "eu": 68,
+  "japan": 28
+ },
+ {
+  "diameter_mm": 21.6,
+  "circumference_mm": 67.86,
+  "us_exact": 12.27,
+  "us_nearest_half": 12.5,
+  "uk_nearest": "Y",
+  "eu": 68,
+  "japan": 28
+ },
+ {
+  "diameter_mm": 21.7,
+  "circumference_mm": 68.17,
+  "us_exact": 12.39,
+  "us_nearest_half": 12.5,
+  "uk_nearest": "Y",
+  "eu": 68,
+  "japan": 28
+ },
+ {
+  "diameter_mm": 21.8,
+  "circumference_mm": 68.49,
+  "us_exact": 12.51,
+  "us_nearest_half": 12.5,
+  "uk_nearest": "Y",
+  "eu": 68,
+  "japan": 28
+ },
+ {
+  "diameter_mm": 21.9,
+  "circumference_mm": 68.8,
+  "us_exact": 12.64,
+  "us_nearest_half": 12.5,
+  "uk_nearest": "Y",
+  "eu": 69,
+  "japan": 29
+ },
+ {
+  "diameter_mm": 22,
+  "circumference_mm": 69.12,
+  "us_exact": 12.76,
+  "us_nearest_half": 13,
+  "uk_nearest": "Z",
+  "eu": 69,
+  "japan": 29
+ },
+ {
+  "diameter_mm": 22.1,
+  "circumference_mm": 69.43,
+  "us_exact": 12.88,
+  "us_nearest_half": 13,
+  "uk_nearest": "Z",
+  "eu": 69,
+  "japan": 29
+ },
+ {
+  "diameter_mm": 22.2,
+  "circumference_mm": 69.74,
+  "us_exact": 13,
+  "us_nearest_half": 13,
+  "uk_nearest": "Z",
+  "eu": 70,
+  "japan": 30
+ },
+ {
+  "diameter_mm": 22.3,
+  "circumference_mm": 70.06,
+  "us_exact": 13.13,
+  "us_nearest_half": 13,
+  "uk_nearest": "Z",
+  "eu": 70,
+  "japan": 30
+ },
+ {
+  "diameter_mm": 22.4,
+  "circumference_mm": 70.37,
+  "us_exact": 13.25,
+  "us_nearest_half": 13.5,
+  "uk_nearest": "Z+1",
+  "eu": 70,
+  "japan": 30
+ },
+ {
+  "diameter_mm": 22.5,
+  "circumference_mm": 70.69,
+  "us_exact": 13.37,
+  "us_nearest_half": 13.5,
+  "uk_nearest": "Z+1",
+  "eu": 71,
+  "japan": 31
+ },
+ {
+  "diameter_mm": 22.6,
+  "circumference_mm": 71,
+  "us_exact": 13.5,
+  "us_nearest_half": 13.5,
+  "uk_nearest": "Z+1",
+  "eu": 71,
+  "japan": 31
+ },
+ {
+  "diameter_mm": 22.7,
+  "circumference_mm": 71.31,
+  "us_exact": 13.62,
+  "us_nearest_half": 13.5,
+  "uk_nearest": "Z+1",
+  "eu": 71,
+  "japan": 31
+ },
+ {
+  "diameter_mm": 22.8,
+  "circumference_mm": 71.63,
+  "us_exact": 13.74,
+  "us_nearest_half": 13.5,
+  "uk_nearest": "Z+1",
+  "eu": 72,
+  "japan": 32
+ },
+ {
+  "diameter_mm": 22.9,
+  "circumference_mm": 71.94,
+  "us_exact": 13.87,
+  "us_nearest_half": 14,
+  "uk_nearest": "Z+2",
+  "eu": 72,
+  "japan": 32
+ },
+ {
+  "diameter_mm": 23,
+  "circumference_mm": 72.26,
+  "us_exact": 13.99,
+  "us_nearest_half": 14,
+  "uk_nearest": "Z+2",
+  "eu": 72,
+  "japan": 32
+ },
+ {
+  "diameter_mm": 23.1,
+  "circumference_mm": 72.57,
+  "us_exact": 14.11,
+  "us_nearest_half": 14,
+  "uk_nearest": "Z+2",
+  "eu": 73,
+  "japan": 33
+ },
+ {
+  "diameter_mm": 23.2,
+  "circumference_mm": 72.88,
+  "us_exact": 14.23,
+  "us_nearest_half": 14,
+  "uk_nearest": "Z+2",
+  "eu": 73,
+  "japan": 33
+ },
+ {
+  "diameter_mm": 23.3,
+  "circumference_mm": 73.2,
+  "us_exact": 14.36,
+  "us_nearest_half": 14.5,
+  "uk_nearest": "Z+3",
+  "eu": 73,
+  "japan": 33
+ },
+ {
+  "diameter_mm": 23.4,
+  "circumference_mm": 73.51,
+  "us_exact": 14.48,
+  "us_nearest_half": 14.5,
+  "uk_nearest": "Z+3",
+  "eu": 74,
+  "japan": 34
+ },
+ {
+  "diameter_mm": 23.5,
+  "circumference_mm": 73.83,
+  "us_exact": 14.6,
+  "us_nearest_half": 14.5,
+  "uk_nearest": "Z+3",
+  "eu": 74,
+  "japan": 34
+ },
+ {
+  "diameter_mm": 23.6,
+  "circumference_mm": 74.14,
+  "us_exact": 14.73,
+  "us_nearest_half": 14.5,
+  "uk_nearest": "Z+3",
+  "eu": 74,
+  "japan": 34
+ },
+ {
+  "diameter_mm": 23.7,
+  "circumference_mm": 74.46,
+  "us_exact": 14.85,
+  "us_nearest_half": 15,
+  "uk_nearest": "Z+4",
+  "eu": 74,
+  "japan": 34
+ },
+ {
+  "diameter_mm": 23.8,
+  "circumference_mm": 74.77,
+  "us_exact": 14.97,
+  "us_nearest_half": 15,
+  "uk_nearest": "Z+4",
+  "eu": 75,
+  "japan": 35
+ },
+ {
+  "diameter_mm": 23.9,
+  "circumference_mm": 75.08,
+  "us_exact": 15.1,
+  "us_nearest_half": 15,
+  "uk_nearest": "Z+4",
+  "eu": 75,
+  "japan": 35
+ },
+ {
+  "diameter_mm": 24,
+  "circumference_mm": 75.4,
+  "us_exact": 15.22,
+  "us_nearest_half": 15,
+  "uk_nearest": "Z+4",
+  "eu": 75,
+  "japan": 35
+ },
+ {
+  "diameter_mm": 24.1,
+  "circumference_mm": 75.71,
+  "us_exact": 15.34,
+  "us_nearest_half": 15.5,
+  "uk_nearest": "Z+5",
+  "eu": 76,
+  "japan": 36
+ },
+ {
+  "diameter_mm": 24.2,
+  "circumference_mm": 76.03,
+  "us_exact": 15.47,
+  "us_nearest_half": 15.5,
+  "uk_nearest": "Z+5",
+  "eu": 76,
+  "japan": 36
+ },
+ {
+  "diameter_mm": 24.3,
+  "circumference_mm": 76.34,
+  "us_exact": 15.59,
+  "us_nearest_half": 15.5,
+  "uk_nearest": "Z+5",
+  "eu": 76,
+  "japan": 36
+ },
+ {
+  "diameter_mm": 24.4,
+  "circumference_mm": 76.65,
+  "us_exact": 15.71,
+  "us_nearest_half": 15.5,
+  "uk_nearest": "Z+5",
+  "eu": 77,
+  "japan": 37
+ },
+ {
+  "diameter_mm": 24.5,
+  "circumference_mm": 76.97,
+  "us_exact": 15.83,
+  "us_nearest_half": 16,
+  "uk_nearest": "Z+6",
+  "eu": 77,
+  "japan": 37
+ },
+ {
+  "diameter_mm": 24.6,
+  "circumference_mm": 77.28,
+  "us_exact": 15.96,
+  "us_nearest_half": 16,
+  "uk_nearest": "Z+6",
+  "eu": 77,
+  "japan": 37
+ }
+]

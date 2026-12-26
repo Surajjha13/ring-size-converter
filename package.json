@@ -1,0 +1,13 @@
+{
+  "name": "ring-size-converter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Convert ring sizes between US, UK, EU, Japan and millimetres, one at a time or a whole list",
+  "main": "lib/ring-size.js",
+  "scripts": {
+    "data": "node scripts/build-data.mjs",
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
